@@ -235,7 +235,8 @@ section { position: relative; }
 .t-jan { grid-column: span 2; grid-row: span 2; background: var(--sky); padding-bottom: 0; }
 .t-review { grid-column: span 2; grid-row: span 2; background: var(--peach); padding-bottom: 0; }
 .t-widget, .t-discreet, .t-cloud { grid-column: span 2; }
-.t-norms, .t-noads { grid-column: span 3; }
+.t-norms, .t-noads, .t-occasion { grid-column: span 2; }
+.t-occasion { background: var(--sage); }
 .t-noads { background: var(--moss); }
 .t-noads p { color: var(--forest); }
 .paths { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 10px; }
@@ -260,8 +261,8 @@ section { position: relative; }
   .bento { grid-template-columns: repeat(2, 1fr); }
   .t-paths { grid-column: span 2; }
   .t-jan, .t-review { grid-column: span 1; }
-  .t-widget, .t-discreet, .t-cloud, .t-norms, .t-noads { grid-column: span 1; }
-  .t-widget { grid-column: span 2; }
+  .t-widget, .t-discreet, .t-cloud, .t-norms, .t-noads, .t-occasion { grid-column: span 1; }
+  .t-widget, .t-occasion { grid-column: span 2; }
 }
 @media (max-width: 600px) {
   .bento { grid-template-columns: 1fr; }
